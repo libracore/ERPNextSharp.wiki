@@ -40,6 +40,7 @@ Note: the following fields are mandatory:
 
 # Adding a reference 
 Use something like this to create a new reference item
+
     if (client != null)
     {
     	PaymentEntryReference r = new PaymentEntryReference();
